@@ -58,7 +58,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/N3koSempai/KliaStore.git
-        tag: v2.23.2
-        commit: e07ea925e3f92ff8d61269044db61bdc5fd7b41f
+        tag: v2.24.0
+        commit: 787c1f6491f302f8fdf7aecddc2be80c5bc37f79
       - generated-sources.json
       - cargo-sources.json
